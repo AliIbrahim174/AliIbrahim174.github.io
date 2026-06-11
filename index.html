@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ali Mahmoud Ahmed Ibrahim — Biomedical Engineering student building medical software, AI/data, embedded systems, and digital health projects." />
+  <meta name="author" content="Ali Mahmoud Ahmed Ibrahim" />
+
+  <meta property="og:title" content="Ali Mahmoud Ahmed Ibrahim | Biomedical Engineering Portfolio" />
+  <meta property="og:description" content="Medical software, AI/data, embedded systems, medical devices, and digital health projects." />
+  <meta property="og:type" content="website" />
+
+  <title>Ali Mahmoud Ahmed Ibrahim | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#home" aria-label="Ali Mahmoud Ahmed Ibrahim home">
+        <span class="brand-mark">A</span>
+        <span>Ali Mahmoud</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#cv">CV</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Biomedical Engineering · Software · AI/Data · Embedded Systems</p>
+          <h1>Building practical healthcare engineering solutions.</h1>
+          <p class="hero-text">
+            I am Ali Mahmoud Ahmed Ibrahim, a third-year Biomedical Engineering student at Cairo University.
+            I build projects at the intersection of medical software, AI/data, embedded biomedical systems,
+            medical devices, and digital health.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn secondary" href="https://github.com/AliIbrahim174" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="btn secondary" href="https://www.linkedin.com/in/ali-mahmoud-ibrahim/" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+
+          <div class="hero-tags" aria-label="Focus areas">
+            <span>Medical Software</span>
+            <span>Flutter</span>
+            <span>Image Processing</span>
+            <span>Embedded Systems</span>
+            <span>Digital Health</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Profile summary">
+          <div class="avatar">AI</div>
+          <h2>Ali Mahmoud Ahmed Ibrahim</h2>
+          <p>Biomedical Engineering Student</p>
+          <div class="quick-stats">
+            <div>
+              <strong>6+</strong>
+              <span>Featured Projects</span>
+            </div>
+            <div>
+              <strong>662</strong>
+              <span>GitHub Contributions</span>
+            </div>
+            <div>
+              <strong>2</strong>
+              <span>CV Tracks</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Profile Summary</h2>
+        </div>
+        <p class="section-lead">
+          My work focuses on turning biomedical and healthcare problems into functional engineering projects —
+          from medical image processing apps and hospital information systems to EMG-controlled prosthetics,
+          cross-platform audio software, and STM32-based embedded systems.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Portfolio</p>
+            <h2>Featured Engineering Projects</h2>
+          </div>
+          <p>Recruiter-ready projects grouped around healthcare technology, software engineering, AI/data, and embedded systems.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured">
+            <div class="project-top">
+              <span class="project-area">Medical Software / Image Processing</span>
+              <span class="project-badge">Featured</span>
+            </div>
+            <h3>Medical Image Enhancement Desktop App</h3>
+            <p>
+              Desktop application for medical and standard image enhancement with DICOM support and
+              from-scratch image processing algorithms.
+            </p>
+            <ul>
+              <li>PyQt5 GUI with processing pipeline</li>
+              <li>DICOM, PNG, JPEG, BMP, TIFF support</li>
+              <li>Spatial and frequency-domain processing</li>
+            </ul>
+            <div class="stack">Python · PyQt5 · NumPy · pydicom</div>
+            <a href="https://github.com/AliIbrahim174/medical-image-enhancement-app" target="_blank" rel="noreferrer">View Repository →</a>
+          </article>
+
+          <article class="project-card featured">
+            <div class="project-top">
+              <span class="project-area">Cross-Platform Software / Audio Streaming</span>
+              <span class="project-badge">Featured</span>
+            </div>
+            <h3>Iqa3 — SoundCloud Clone</h3>
+            <p>
+              Flutter cross-platform SoundCloud-style client with auth, profiles, upload, playback,
+              messaging, notifications, playlists, and deep links.
+            </p>
+            <ul>
+              <li>BLoC/Cubit-based state management</li>
+              <li>Audio service, mini-player, and full player</li>
+              <li>Sprint-based QA and team integration</li>
+            </ul>
+            <div class="stack">Flutter · Dart · BLoC · Dio · Firebase</div>
+            <a href="https://github.com/SWE-Team-9/Cross" target="_blank" rel="noreferrer">View Repository →</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-area">Biomedical Devices / Assistive Tech</span>
+            </div>
+            <h3>CyberHand</h3>
+            <p>
+              Low-cost EMG-controlled prosthetic upper-limb prototype using embedded control,
+              motor actuation, and a 3D-printed structure.
+            </p>
+            <ul>
+              <li>Best Prototype Award</li>
+              <li>4th place in Egypt IoT & AI Challenge</li>
+              <li>Individual end-to-end prototype</li>
+            </ul>
+            <div class="stack">Arduino · EMG Sensor · Motors · 3D Printing</div>
+            <a href="https://github.com/AliIbrahim174/cyberhand-emg-prosthetic-hand" target="_blank" rel="noreferrer">View Repository →</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-area">AI / Data / Web</span>
+            </div>
+            <h3>CZMD Exoplanet Habitability Platform</h3>
+            <p>
+              NASA Space Apps project for assessing exoplanet habitability using NASA Exoplanet Archive data.
+            </p>
+            <ul>
+              <li>1st Place — Port Said Branch</li>
+              <li>2024 Global Nominee</li>
+              <li>Built as MVP in less than 48 hours</li>
+            </ul>
+            <div class="stack">Python · Scikit-learn · MySQL · React</div>
+            <a href="https://github.com/AliIbrahim174/czmd-exoplanet-habitability-platform" target="_blank" rel="noreferrer">View Repository →</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-area">Digital Health / Healthcare Software</span>
+            </div>
+            <h3>Hospital Information System — Ophthalmology</h3>
+            <p>
+              React + TypeScript hospital information system for ophthalmology workflows, appointments,
+              visit notes, uploads, and dashboards.
+            </p>
+            <ul>
+              <li>Role-based access: Admin, Doctor, Patient</li>
+              <li>Appointment and visit-note workflow</li>
+              <li>REST API service integration</li>
+            </ul>
+            <div class="stack">React · TypeScript · Vite · REST API</div>
+            <a href="https://github.com/AliIbrahim174/hospital-information-system-ophthalmology" target="_blank" rel="noreferrer">View Repository →</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-area">Data Structures & Algorithms</span>
+            </div>
+            <h3>Space Exploration Mars Station Simulator</h3>
+            <p>
+              C++ simulation system for Mars mission assignment and resource management using data structures and OOP.
+            </p>
+            <ul>
+              <li>Team leader in 3-member team</li>
+              <li>Queues, priority queues, and stacks</li>
+              <li>Full-mark academic project</li>
+            </ul>
+            <div class="stack">C++ · OOP · Queues · Priority Queues</div>
+            <a href="https://github.com/AliIbrahim174/space-exploration-dsa-simulator" target="_blank" rel="noreferrer">View Repository →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Capabilities</p>
+            <h2>Technical Skills</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-block">
+            <h3>Programming & Software</h3>
+            <p>Python · C++ · JavaScript · Dart · Flutter · MATLAB</p>
+          </div>
+          <div class="skill-block">
+            <h3>AI, Data & Image Processing</h3>
+            <p>Machine Learning · NumPy · Pandas · Matplotlib · Scikit-learn · PyQt5</p>
+          </div>
+          <div class="skill-block">
+            <h3>Embedded Systems & Hardware</h3>
+            <p>Arduino · STM32 · Sensors · EMG · Motor Control · 3D Printing</p>
+          </div>
+          <div class="skill-block">
+            <h3>Databases & Tools</h3>
+            <p>MySQL · PostgreSQL · MongoDB · Git · VS Code · REST APIs</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements" class="section achievements-section">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Recognition</p>
+          <h2>Selected Achievements</h2>
+        </div>
+        <ul class="achievement-list">
+          <li>NASA Space Apps Challenge — 1st Place at Port Said Branch & 2024 Global Nominee</li>
+          <li>Egypt IoT & AI Challenge — Best Prototype Award & 4th Place for CyberHand</li>
+          <li>Cairo University Eco Racing Team — 1st Place in Lane Follower Car Competition</li>
+          <li>Tatawwar Egypt Innovation Program — Top 10% Semi-Finalist</li>
+          <li>International Kangaroo Math Competition — Silver Medal</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="cv" class="section cv-section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Documents</p>
+            <h2>CV Tracks</h2>
+          </div>
+          <p>Two focused CV versions for different application tracks.</p>
+        </div>
+
+        <div class="cv-grid">
+          <article class="cv-card">
+            <h3>Software / AI / Data CV</h3>
+            <p>Best for software engineering, AI/data, Flutter, medical software, and digital health roles.</p>
+            <a class="btn primary" href="assets/cv/Ali_Mahmoud_Ahmed_Ibrahim_Software_AI_Data_CV.pdf" target="_blank">View CV</a>
+          </article>
+
+          <article class="cv-card">
+            <h3>Embedded / Biomedical Devices CV</h3>
+            <p>Best for embedded systems, biomedical devices, assistive technology, and medical hardware roles.</p>
+            <a class="btn primary" href="assets/cv/Ali_Mahmoud_Ahmed_Ibrahim_Embedded_Biomedical_Devices_CV.pdf" target="_blank">View CV</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-card">
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s connect</h2>
+        <p>
+          I am open to internships, collaborative projects, and opportunities in medical software,
+          AI/data, embedded systems, digital health, and biomedical devices.
+        </p>
+
+        <div class="contact-actions">
+          <a class="btn primary" href="mailto:alimakhedrwork@outlook.com">Email Me</a>
+          <a class="btn secondary" href="https://github.com/AliIbrahim174" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn secondary" href="https://www.linkedin.com/in/ali-mahmoud-ibrahim/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ali Mahmoud Ahmed Ibrahim</p>
+      <p>Building practical engineering solutions for healthcare innovation.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
