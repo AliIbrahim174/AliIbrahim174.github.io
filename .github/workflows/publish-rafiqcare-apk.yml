@@ -1,0 +1,51 @@
+name: Publish public RafiqCare APK
+run-name: Publish RafiqCare v1.0.0 APK
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/publish-rafiqcare-apk.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/publish-rafiqcare-apk.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      APK_ARCHIVE_URL: 'https://sdmntprpolandcentral.oaiusercontent.com/files/00000000-acbc-820a-9f48-ab8d102d05a9/raw?se=2026-07-27T15:51:37Z&sp=r&sv=2026-02-06&sr=b&scid=54c52c1c-783b-513d-8813-fff37419c3d5&skoid=8981e47a-681f-4a6a-b86c-73d6347614b7&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-07-27T09:51:38Z&ske=2026-07-29T09:51:38Z&sks=b&skv=2026-02-06&sig=TaONz3jlCXAktWOk4wvolCkInpWO3Ln3cxHYyjDRKT0%3D'
+      RELEASE_TAG: rafiqcare-v1.0.0
+      APK_NAME: RafiqCare-v1.0.0.apk
+
+    steps:
+      - name: Checkout public repository
+        uses: actions/checkout@v4
+
+      - name: Download built APK archive
+        run: |
+          curl --fail --location --retry 3 "$APK_ARCHIVE_URL" --output /tmp/rafiqcare.zip
+          mkdir -p /tmp/rafiqcare
+          unzip -o /tmp/rafiqcare.zip -d /tmp/rafiqcare
+          test -s "/tmp/rafiqcare/$APK_NAME"
+          sha256sum "/tmp/rafiqcare/$APK_NAME"
+
+      - name: Publish public GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete "$RELEASE_TAG" --cleanup-tag --yes || true
+          gh release create "$RELEASE_TAG" \
+            "/tmp/rafiqcare/$APK_NAME#RafiqCare Android APK" \
+            "/tmp/rafiqcare/$APK_NAME.sha256#SHA-256 checksum" \
+            --target main \
+            --title "RafiqCare v1.0.0 — Android" \
+            --notes "Public Android prototype build for the StepWell judging demonstration. This is an engineering prototype, not a certified medical device. Install the APK, allow installation from the browser or file manager, then grant Bluetooth and Nearby Devices permission. Only one phone can connect to the StepWell ESP32 at a time."
